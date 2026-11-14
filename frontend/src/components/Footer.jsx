@@ -14,7 +14,7 @@ function Footer() {
 
       {/* right side: address and contact */}
       <div className="footer-right">
-        <p>812 Windbury street SW Airdrie</p>
+        <p>AIRDRIE, ALBERTA</p>
         <p>INFO@HUSSAINIS.COM</p>
         <p>4034378241</p>
       </div>
